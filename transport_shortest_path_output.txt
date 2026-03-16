@@ -1,0 +1,36 @@
+Transportation Network Shortest Path
+
+List of Intersections (Nodes):
+['A', 'B', 'C', 'D', 'E']
+
+List of Roads (Edges with Travel Time):
+A -> B : 4
+A -> C : 2
+B -> A : 4
+B -> C : 5
+B -> D : 10
+C -> A : 2
+C -> B : 5
+C -> D : 3
+D -> B : 10
+D -> C : 3
+D -> E : 4
+E -> D : 4
+
+Source: A
+Destination: E
+
+Algorithm Steps (Distance Updates):
+Updated distance of B to 4 via A
+Updated distance of C to 2 via A
+Updated distance of D to 5 via C
+Updated distance of E to 9 via D
+
+Final Shortest Path:
+A -> C -> D -> E
+
+Minimum Total Travel Time:
+9
+
+Time Complexity of Dijkstra Algorithm:
+O((V + E) log V)
